@@ -9,7 +9,7 @@ using TurtleBot3 Waffle + LiDAR + SLAM + Nav2 + custom explore. Shortest time wi
 
 ```bash
 # Clone with all submodules (ld08_driver, coin_d4_driver)
-git clone --recursive <repo-url> turtlebot_ws
+git clone --recursive https://github.com/Alvin0523/turtle3_exploration.git turtlebot_ws
 cd turtlebot_ws
 
 # If you already cloned without --recursive:
